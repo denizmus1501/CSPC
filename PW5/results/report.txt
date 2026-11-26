@@ -1,0 +1,7 @@
+seismogram_A: P arrived at 108.42 s and S at 144.08 s.
+Origin time 59.04 s, distance 306.13 km (±8.58 km for ±1 s in S), PGV 1.5105 cm/s, magnitude 6.66.
+
+seismogram_B: P arrived at 84.25 s and S at 102.43 s.
+Origin time 59.08 s, distance 156.07 km (±8.58 km for ±1 s in S), PGV 0.5711 cm/s, magnitude 5.36.
+
+Closest: seismogram_B. Strongest: seismogram_A.

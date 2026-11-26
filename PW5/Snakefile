@@ -1,0 +1,41 @@
+rule all:
+    input:
+        "results/report.txt",
+        "results/events.csv",
+        "results/01_record.png",
+        "results/02_quiet_zoom.png",
+        "results/03_fft.png",
+        "results/04_noise_spectrum.png",
+        "results/05_removed.png",
+        "results/06_envelopes.png",
+        "results/07_arrivals.png",
+        "results/08_spectrogram.png",
+
+
+rule analyse:
+    input:
+        "data/seismogram_A.csv",
+        "data/seismogram_B.csv",
+        "analyse.py",
+    output:
+        "results/events.csv",
+        "results/01_record.png",
+        "results/02_quiet_zoom.png",
+        "results/03_fft.png",
+        "results/04_noise_spectrum.png",
+        "results/05_removed.png",
+        "results/06_envelopes.png",
+        "results/07_arrivals.png",
+        "results/08_spectrogram.png",
+    shell:
+        "python analyse.py"
+
+
+rule report:
+    input:
+        "results/events.csv",
+        "report.py",
+    output:
+        "results/report.txt",
+    shell:
+        "python report.py"
